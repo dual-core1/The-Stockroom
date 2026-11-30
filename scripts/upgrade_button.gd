@@ -11,7 +11,7 @@ enum ButtonType {
 
 @export var type: ButtonType = ButtonType.NONE
 
-# this one is extremely simple only because of the specific costs in values.gd
+# originally, the costs could go much higher -- this function is now useless
 func format_cost(val: int) -> String:
 	if val > 9000:
 		@warning_ignore("integer_division") # I KNOW!

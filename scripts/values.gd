@@ -5,12 +5,12 @@ const costs: Array[int] = [
 	100,
 	500,
 	1000,
+	1500,
 	2000,
-	5000,
-	7000,
-	9000,
-	10000,
-	11000,
+	2500,
+	3000,
+	3500,
+	4000,
 	0        # This is a placeholder value to prevent out of bounds errors.
 ]            # The max is 9, not 10
 
