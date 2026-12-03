@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://bc8gv7b1pxeea" path="res://prefabs/ramp.tscn" id="3_e124b"]
 [ext_resource type="PackedScene" uid="uid://dqcl5daore3si" path="res://prefabs/player.tscn" id="4_ct7aa"]
 [ext_resource type="PackedScene" uid="uid://0r1yqoooglcq" path="res://prefabs/game_over.tscn" id="5_101mb"]
+[ext_resource type="AudioStream" uid="uid://b0b7ewiiv1iag" path="res://audio/gameplay.ogg" id="11_ctvyo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4kxuq"]
 size = Vector2(39, 384)
@@ -106,6 +107,10 @@ environment = SubResource("Environment_e124b")
 
 [node name="environment animator" type="AnimationPlayer" parent="." unique_id=1134755289]
 libraries/ = SubResource("AnimationLibrary_hbo4f")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1750067143]
+stream = ExtResource("11_ctvyo")
+autoplay = true
 
 [connection signal="timeout" from="spawn" to="." method="_on_timer_timeout"]
 [connection signal="timeout" from="power decay" to="." method="_on_power_decay_timeout"]
